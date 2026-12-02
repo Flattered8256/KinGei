@@ -17,9 +17,14 @@ hero:
       variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+<section class="splash-section splash-feature">
+	<div class="splash-feature__copy">
 
-<section class="splash-section">
+## Full-featured chat
+
+Direct and group messages. Message read receipts, replies, and deletion.
+
+	</div>
 	<figure class="screenshot">
 		<img
 			class="light:sl-hidden"
@@ -36,25 +41,4 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 			height="1440"
 		/>
 	</figure>
-</section>
-
-<section class="splash-section">
-
-## What you can do
-
-<CardGrid>
-	<Card title="Direct and group chat" icon="comment">
-		Add friends, one-to-one chat, create groups.
-	</Card>
-	<Card title="Photos and files" icon="document">
-		Upload attachments, preview media.
-	</Card>
-	<Card title="Presence and notifications" icon="information">
-		Online status, read receipts, browser notifications.
-	</Card>
-	<Card title="Site admin" icon="setting">
-		Sign-up options, member management.
-	</Card>
-</CardGrid>
-
 </section>
